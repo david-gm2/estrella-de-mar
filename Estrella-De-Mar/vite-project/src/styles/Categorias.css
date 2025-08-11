@@ -1,0 +1,384 @@
+/* ========================================
+   CATEGORIES SECTION - CATALOG INSPIRED
+   ======================================== */
+
+.categories {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 80px 0;
+  position: relative;
+  background: linear-gradient(135deg, #f8f6f3 0%, #f2efea 100%);
+}
+
+/* Header */
+.category-header {
+  text-align: center;
+  margin-bottom: 70px;
+  position: relative;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 400;
+  color: #8b6f47;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.category-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: #a0826d;
+  font-weight: 400;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+}
+
+/* Energy line - sutil como el catálogo */
+.energy-line {
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a876, #d4af37, #c9a876, transparent);
+  margin: 0 auto;
+  border-radius: 1px;
+  animation: energyPulse 4s ease-in-out infinite;
+  position: relative;
+  opacity: 0.8;
+}
+
+.energy-line::after {
+  content: '';
+  position: absolute;
+  top: -0.5px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 118, 0.2), transparent);
+  border-radius: 1px;
+  animation: energyPulse 4s ease-in-out infinite reverse;
+}
+
+/* Grid */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+  gap: 40px;
+  margin-bottom: 60px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.category-card {
+  position: relative;
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 
+    0 8px 32px rgba(139, 111, 71, 0.15),
+    0 0 0 1px rgba(201, 168, 118, 0.1);
+}
+
+/* Overlay */
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, 
+    rgba(139, 111, 71, 0.2) 0%, 
+    rgba(160, 130, 109, 0.3) 50%, 
+    rgba(139, 111, 71, 0.2) 100%
+  );
+  transition: all 0.4s ease;
+  z-index: 1;
+}
+
+/* Glow effect - inspirado en el catálogo */
+.category-glow {
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(45deg, 
+    rgba(201, 168, 118, 0.3), 
+    rgba(212, 175, 55, 0.2), 
+    rgba(201, 168, 118, 0.3)
+  );
+  background-size: 200% 200%;
+  border-radius: 18px;
+  opacity: 0;
+  animation: subtleGlow 5s ease-in-out infinite;
+  transition: opacity 0.4s ease;
+  z-index: 0;
+}
+
+/* Content */
+.category-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+}
+
+.category-info {
+  width: 100%;
+}
+
+.category-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin: 0 0 12px 0;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  transform: translateY(8px);
+  transition: all 0.4s ease;
+  text-transform: uppercase;
+}
+
+.category-description {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+  opacity: 0.95;
+  transform: translateY(12px);
+  transition: all 0.4s ease;
+  font-style: italic;
+}
+
+.category-action {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: all 0.4s ease;
+}
+
+.category-action span {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #f8f6f3;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, rgba(139, 111, 71, 0.8), rgba(160, 130, 109, 0.8));
+  border-radius: 30px;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(201, 168, 118, 0.4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+.category-action span::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid #f8f6f3;
+  border-right: 2px solid #f8f6f3;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effects - estilo catálogo elegante */
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 16px 48px rgba(139, 111, 71, 0.25),
+    0 0 0 1px rgba(201, 168, 118, 0.3);
+}
+
+.category-card:hover .category-overlay {
+  background: linear-gradient(135deg, 
+    rgba(139, 111, 71, 0.1) 0%, 
+    rgba(160, 130, 109, 0.2) 50%, 
+    rgba(139, 111, 71, 0.1) 100%
+  );
+}
+
+.category-card:hover .category-glow {
+  opacity: 1;
+}
+
+.category-card:hover .category-title {
+  transform: translateY(0);
+  text-shadow: 0 0 20px rgba(201, 168, 118, 0.5);
+}
+
+.category-card:hover .category-description {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.category-card:hover .category-action {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.category-card:hover .category-action span {
+  background: linear-gradient(135deg, rgba(139, 111, 71, 0.95), rgba(160, 130, 109, 0.95));
+  border-color: rgba(201, 168, 118, 0.6);
+}
+
+.category-card:hover .category-action span::after {
+  transform: translateY(-50%) rotate(45deg) translateX(2px);
+}
+
+/* Footer */
+.category-footer {
+  text-align: center;
+  margin-top: 50px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.btn-view-all {
+  display: inline-block;
+  background: linear-gradient(135deg, #8b6f47 0%, #a0826d 100%);
+  color: #f8f6f3;
+  padding: 16px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  border: 2px solid rgba(201, 168, 118, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-view-all::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(201, 168, 118, 0.2) 0%, rgba(212, 175, 55, 0.2) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.btn-view-all:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(139, 111, 71, 0.3);
+  border-color: rgba(201, 168, 118, 0.6);
+}
+
+.btn-view-all:hover::before {
+  opacity: 1;
+}
+
+/* Animations */
+@keyframes energyPulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scaleX(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1.02);
+  }
+}
+
+@keyframes subtleGlow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .categories {
+    padding: 60px 0;
+  }
+  
+  .category-header {
+    margin-bottom: 50px;
+    padding: 0 24px;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+  }
+  
+  .category-subtitle {
+    font-size: 1rem;
+    padding: 0 20px;
+  }
+  
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 0 24px;
+  }
+  
+  .category-card {
+    height: 320px;
+  }
+  
+  .category-content {
+    padding: 30px;
+  }
+  
+  .category-title {
+    font-size: 1.8rem;
+  }
+  
+  .category-description {
+    font-size: 0.9rem;
+  }
+  
+  .category-action span {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+  }
+  
+  .category-action span::after {
+    right: 12px;
+    width: 6px;
+    height: 6px;
+  }
+  
+  .btn-view-all {
+    padding: 14px 36px;
+    font-size: 0.9rem;
+    letter-spacing: 1.2px;
+  }
+}

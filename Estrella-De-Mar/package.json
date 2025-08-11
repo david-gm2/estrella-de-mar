@@ -1,0 +1,24 @@
+{
+  "name": "estrella-de-mar",
+  "version": "1.0.0",
+  "description": "E-commerce de santería y aromaterapia - Aplicación completa",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd vite-project/backend && npm run dev",
+    "frontend": "cd vite-project && npm run dev",
+    "start": "concurrently \"npm run backend:start\" \"npm run frontend:preview\"",
+    "backend:start": "cd vite-project/backend && npm start",
+    "frontend:preview": "cd vite-project && npm run preview",
+    "install:all": "npm install && cd vite-project && npm install && cd backend && npm install",
+    "build": "cd vite-project && npm run build"
+  },
+  "keywords": ["ecommerce", "santeria", "aromaterapia", "fullstack", "react", "nodejs"],
+  "author": "Santiago",
+  "license": "ISC",
+  "dependencies": {
+    "slick-carousel": "^1.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

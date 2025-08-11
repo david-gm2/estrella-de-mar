@@ -1,0 +1,109 @@
+/* Archivo limpio - CSS problemático del header removido */
+
+/* ========================================
+   SISTEMA DE ESPACIADO Y TIPOGRAFÍA HOME
+   ======================================== */
+
+/* Contenedor principal de Home */
+.home-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Sistema de espaciado entre secciones */
+.home-section {
+  margin-bottom: 80px;
+}
+
+.home-section:last-child {
+  margin-bottom: 40px;
+}
+
+/* Títulos de sección unificados */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: #2f2f2f;
+  margin-bottom: 60px;
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.section-title.small {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* Subtítulos de sección */
+.section-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  margin-top: -20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Espaciado especial para secciones después del Hero */
+.home-section.after-hero {
+  padding-top: 60px;
+}
+
+/* Espaciado para secciones con fondo */
+.home-section.with-background {
+  padding: 80px 0;
+  margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 0 15px;
+  }
+  
+  .home-section {
+    margin-bottom: 60px;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  
+  .section-title.small {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+  
+  .section-subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .home-section.after-hero {
+    padding-top: 40px;
+  }
+  
+  .home-section.with-background {
+    padding: 60px 0;
+  }
+}
+
+/* Variables CSS para colores consistentes */
+:root {
+  --primary-color: #ba8918;
+  --secondary-color: #e1bfa1;
+  --text-dark: #2f2f2f;
+  --text-medium: #4b3e2f;
+  --text-light: #666;
+  --background-light: #fffaf6;
+  --background-warm: #fbeee6;
+}

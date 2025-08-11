@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Sahumerios",
+    "value": "sahumerios",
+    "img": "sahumerio-cat.webp",
+    "description": "Purificá tu energía. Dejá que el humo hable por vos."
+  },
+  {
+    "id": 2,
+    "name": "Velas & Velones",
+    "value": "velas",
+    "img": "velas-cat.jpeg",
+    "description": "Encendé un propósito. Iluminá tu ritual."
+  },
+  {
+    "id": 3,
+    "name": "Difusores",
+    "value": "difusores",
+    "img": "difusores-cat.webp",
+    "description": "Fragancias que transforman ambientes en refugios."
+  },
+  {
+    "id": 4,
+    "name": "Santería",
+    "value": "santeria",
+    "img": "santeria-cat.jpeg",
+    "description": "Conectá con lo sagrado. Cuidá tu camino."
+  },
+  {
+    "id": 5,
+    "name": "Bijouteria",
+    "value": "bijouteria",
+    "img": "bijouteria-cat.jpeg",
+    "description": "Acompáñame en el camino. Disfruta de la estetica."
+  },
+  {
+    "id": 6,
+    "name": "Ceremonias",
+    "value": "ceremonias",
+    "img": "ceremonias-cat.jpeg",
+    "description": "Acompáñame en el camino. Disfruta de la música."
+  }
+]

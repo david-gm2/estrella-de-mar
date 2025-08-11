@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap');
+
+/* ========================================
+   HERO - CATALOG INSPIRED DESIGN
+   ======================================== */
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background: rgba(187, 168, 132, 0.5);
+  z-index: 1;
+}
+
+.rout-access {
+  position: absolute;
+  top: 100px;
+  left: 30px;
+  z-index: 2;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #4b3e2f;
+}
+
+.rout-navigation {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.rout-navigation:hover {
+  color: #201c18; 
+  font-weight: 600;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  color: #4b3e2f;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #3a3838;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.btn-primary {
+  background-color: #e1bfa1;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: #d2a988;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.main-btn {
+  font-size: 1.1rem;
+  padding: 14px 30px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(225, 191, 161, 0.4);
+}
+
+.info-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-secondary {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #4b3e2f;
+  padding: 10px 20px;
+  border: 2px solid #e1bfa1;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+  background-color: #e1bfa1;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(225, 191, 161, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .rout-access {
+    top: 140px;
+    left: 20px;
+    font-size: 0.9rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+  
+  .btn-primary {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .main-btn {
+    font-size: 1rem;
+    padding: 12px 25px;
+  }
+  
+  .info-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .btn-secondary {
+    font-size: 0.9rem;
+    padding: 9px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 0 15px;
+  }
+  
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .rout-access {
+    top: 115px;
+    left: 15px;
+    font-size: 0.9rem;
+  }
+  
+  .hero-buttons {
+    gap: 1.2rem;
+  }
+  
+  .main-btn {
+    font-size: 0.95rem;
+    padding: 11px 22px;
+  }
+  
+  .btn-secondary {
+    font-size: 0.85rem;
+    padding: 8px 16px;
+    width: 100%;
+    max-width: 200px;
+  }
+}

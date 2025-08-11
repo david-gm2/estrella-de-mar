@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'System UI', sans-serif;
+  background-color: #fdfdfd;
+  color: #222;
+  line-height: 1.5;
+  margin: 0;
+  scroll-behavior: smooth;
+  overflow-x: hidden; /* Solo ocultar scroll horizontal del body */
+  /* Removido height: 100% para permitir scroll natural */
+}
+
+#root {
+  height: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
